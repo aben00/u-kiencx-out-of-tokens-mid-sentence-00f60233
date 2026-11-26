@@ -1,0 +1,1 @@
+{"description":"Out of Tokens, Mid-Sentence — the funniest error message an AI agent shows when it runs out of tokens mid-sentence, in one line of at most 140 characters.","license":"MIT","main":"main.ts","name":"u-kiencx-out-of-tokens-mid-sentence-00f60233","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
